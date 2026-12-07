@@ -10,13 +10,12 @@ O MesaFácil reúne reservas, fila de espera e ocupação de mesas do Sagrado Sa
 
 
 
-## Execução local
+--Execução local
 
 O sistema usa Python 3.10 ou superior, SQLite e HTML/CSS.
 
-1. Baixe o projeto em **Code → Download ZIP** e extraia a pasta.
-2. No Windows, abra **INICIAR.bat**. Outra opção é executar `python app.py` no terminal da pasta do projeto. No Linux e no macOS, use `python3 app.py`.
-3. Abra http://127.0.0.1:8000 no navegador. Mantenha o terminal aberto durante o uso. Para encerrar, pressione Ctrl+C.
+No Windows, abra **INICIAR.bat**. Outra opção é executar `python app.py` no terminal da pasta do projeto. No Linux e no macOS, use `python3 app.py`.
+Abra http://127.0.0.1:8000 no navegador. Mantenha o terminal aberto durante o uso. Para encerrar, pressione Ctrl+C.
 
 ## Contas fictícias de demonstração
 
