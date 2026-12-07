@@ -52,10 +52,6 @@ Na primeira execução, o sistema cria o arquivo `mesafacil.db` na pasta do proj
 
 Para criar uma cópia do banco, execute `python backup.py copia.db`. Para recuperar os dados em um arquivo separado, use `python backup.py restaurado.db --origem copia.db`. Para abrir a cópia recuperada, encerre o servidor, defina a variável de ambiente `MESAFACIL_DB` com o caminho de `restaurado.db` e inicie o sistema novamente.
 
-</details>
-
-Preparamos esta versão para demonstração local, com dez mesas e contas de acesso predefinidas. Use apenas dados autorizados e mantenha o servidor fora da internet.
-
 ## Equipe Tech2
 
 João Vitor Cordeiro Juliano e Pedro Henrique Sempio  
